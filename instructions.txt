@@ -1,0 +1,4 @@
+create a sample windows forms application.
+
+It should have two text boxes First Name and Last Name.
+create a plan for this, and save as 1_windows_form_app_plan.md
